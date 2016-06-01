@@ -4,11 +4,18 @@ Download the [repository](https://github.com/DusanDimitric/loading-line) and loo
 
 ### Creating the Widget - Step by Step
 
-1. Create a `<div>` element which will contain the widget, and insert it into the `<body>` of your page:
+0. Download the `.css` and `.js` files from this repository
+
+1. Link the widget `.css` and `.js` files to your document (insert the code below into your document's `<head>` element):
+
+		<link href="css/skins/loading-line.css" type="text/css" rel="stylesheet">
+		<script src="js/loading-line.js" type="text/javascript"></script>
+
+2. Create a `<div>` element which will contain the widget, and insert it into the `<body>` of your page:
 
 		<div id="loading-line"></div>
 
-2. In JavaScript, get that element from the DOM:
+3. In JavaScript, get that element from the DOM:
 
 		var loadingLineDiv = document.getElementById('loading-line');
 
@@ -16,7 +23,7 @@ Download the [repository](https://github.com/DusanDimitric/loading-line) and loo
 
 		loadingLineDiv = $('loading-line');
 
-3. Define an options object:
+4. Define an options object:
 
 
 		var options = {
@@ -25,11 +32,11 @@ Download the [repository](https://github.com/DusanDimitric/loading-line) and loo
 			minWidth: 5          // Minimum loading line width (0 - 100, 0 is default)
 		}
 
-4. Create the widget
+5. Create the widget
 
 		var loadingLine = new LoadingLine(options);
 
-* You can also do steps 2-4 in one step like this:
+* You can also do steps 3-5 in one step like this:
 
 		var loadingLine = new LoadingLine({
 			div: $('loading-line'),
