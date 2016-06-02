@@ -52,9 +52,9 @@ Download the [repository](https://github.com/DusanDimitric/loading-line) and loo
 
 *`.getPercent()`* - Returns the percentage value of the widget (0 - 100)
 
-*`.setPercent()`* - Sets the percentage value of the widget (0 - 100)
+*`.setPercent(percent`* - Sets the percentage value of the widget (0 < percent < 100)
 
-*`.addPercent()`* - Adds to the percentage value of the widget (0 - 100)
+*`.addPercent(percent)`* - Adds to the percentage value of the widget (0 < percent < 100)
 
 ### CSS Styling Guide
 
